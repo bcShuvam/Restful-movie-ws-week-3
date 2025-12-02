@@ -1,22 +1,46 @@
 {
-    "movies": [
-        {
-            "id": 1,
-            "title": "Inception",
-            "genre": "Sci-Fi",
-            "year": 2010
-        },
-        {
-            "id": 2,
-            "title": "Pulp Fiction",
-            "genre": "Crime",
-            "year": 1994
-        },
-        {
-            "id": 3,
-            "title": "Dune",
-            "genre": "Sci-Fi",
-            "year": 2021
-        }
-    ]
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "a347",
+      "title": "Batman",
+      "genre": "Sci-Fi",
+      "year": 2022
+    },
+    {
+      "id": "9ce3",
+      "title": "ironman",
+      "genre": "Sci-Fi",
+      "year": 2012
+    },
+    {
+      "id": "7daa",
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "year": 2014
+    },
+    {
+      "id": "2e63",
+      "title": "battleship",
+      "genre": "Sci-Fi",
+      "year": 2012
+    },
+    {
+      "id": "0663",
+      "title": "shawshank redemption",
+      "genre": "Drama",
+      "year": 1994
+    }
+  ]
 }
